@@ -18,11 +18,11 @@ its 2026.10.14.78 release.
   capped vias (the extra-cost process the via-in-pad column refers to).
 - The Koppar rows were re-run on 2026-12-03 (one run per board, as before), from the build in
   production that day; the 2026-10-21 rows are in `../2026-10-placement`.
-- The 2026-12-03 build pours ground and stitches the pours with vias, which the 2026-10-21 build
-  did not, so its via counts include them. Vias on the ground net (default / filled vias):
-  pic-programmer 431 / 431, rp2040-minimal 71 / 72, pico-vga 153 / 148, cm5io 796 / 822,
-  rk3328-som-evb 756 / 760, scalenode-cm4 772 / 772, stmp157-som-evb 960 / 955,
-  imx8mp-som-evb 399 / 1001.
+- The 2026-12-03 build pours ground and stitches the pours together with vias, which the
+  2026-10-21 build did not, and `vias` counts them. The stitching vias (the ones KiCad marks
+  free, tying pours together), default / filled vias: pic-programmer 431 / 431, rp2040-minimal
+  42 / 40, pico-vga 108 / 103, cm5io 663 / 690, rk3328-som-evb 645 / 650, scalenode-cm4
+  627 / 633, stmp157-som-evb 755 / 735, imx8mp-som-evb 186 / 769.
 - Zap! (Mutual Solutions, hosted; service 2026.10.14.78, router r95cf716) was run with
   `harness/run.py zap`, one board at a time: `fab_floor=board`, `minutes=20` (its time is the
   job's run on the service, without queue, upload or download, so the whole cap is routing

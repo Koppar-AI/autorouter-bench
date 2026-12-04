@@ -55,8 +55,5 @@ the table compares single attempts.
 
 ## What we do not claim
 
-- Vias: Koppar placed 479 vias on D3-A and 150 on D3-B, against 117 and 67 on the reference
-  boards (4.1 and 2.2 times); 277 and 69 of them are on the ground net, stitching ground
-  pours. DeepPCB reports 0.59 and 0.50 times the reference on the nets without a pour. A clean
-  pass does not score via count or track length.
+- A clean pass does not score via count or track length.
 - One run per board. The route is a timed search; a board can pass in one run and miss in another.

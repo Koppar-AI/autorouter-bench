@@ -1,0 +1,522 @@
+{
+  "tool": "koppar",
+  "capS": 1200,
+  "boards": [
+    {
+      "board": "cm4-lvds-adapter",
+      "layers": 6,
+      "ratsnest": 377,
+      "seconds": 563.6,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 482.8,
+      "completeAtS": 482.8,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 900,
+      "trackMm": 1904.067,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 2
+    },
+    {
+      "board": "ecp5-dc-scm",
+      "layers": 8,
+      "ratsnest": 1843,
+      "seconds": 1105.5,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": null,
+      "completeAtS": null,
+      "completionPct": 98.16,
+      "unconnected": 34,
+      "vias": 1840,
+      "trackMm": 14047.63,
+      "drc": {
+        "errors": 5,
+        "errorsByType": {
+          "courtyards_overlap": 5
+        },
+        "unconnectedItems": 34
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "ftdi-jtag-programmer",
+      "layers": 4,
+      "ratsnest": 260,
+      "seconds": 221.8,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 194.4,
+      "completeAtS": 194.4,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 378,
+      "trackMm": 1005.79,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "trellis-core",
+      "layers": 4,
+      "ratsnest": 204,
+      "seconds": 25.3,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 7.8,
+      "completeAtS": 7.8,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 314,
+      "trackMm": 767.015,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "bitaxe-ultra",
+      "layers": 4,
+      "ratsnest": 289,
+      "seconds": 195.9,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 163.4,
+      "completeAtS": 163.4,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 829,
+      "trackMm": 2135.884,
+      "drc": {
+        "errors": 3,
+        "errorsByType": {
+          "footprint_type_mismatch": 3
+        },
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 25
+    },
+    {
+      "board": "ender3-loadcell",
+      "layers": 2,
+      "ratsnest": 157,
+      "seconds": 78.3,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 57,
+      "completeAtS": 57,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 153,
+      "trackMm": 910.753,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "rp2040-devboard",
+      "layers": 2,
+      "ratsnest": 135,
+      "seconds": 776.3,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 755.9,
+      "completeAtS": null,
+      "completionPct": 91.11,
+      "unconnected": 12,
+      "vias": 93,
+      "trackMm": 804.232,
+      "drc": {
+        "errors": 3,
+        "errorsByType": {
+          "courtyards_overlap": 3
+        },
+        "unconnectedItems": 12
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "discretesim-hwtest",
+      "layers": 2,
+      "ratsnest": 582,
+      "seconds": 1135.5,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 548.2,
+      "completeAtS": null,
+      "completionPct": 98.8,
+      "unconnected": 7,
+      "vias": 265,
+      "trackMm": 1527.73,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 7
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "water-level-monitor",
+      "layers": 2,
+      "ratsnest": 52,
+      "seconds": 14.2,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 3.3,
+      "completeAtS": 3.3,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 15,
+      "trackMm": 452.513,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "ecp5-bga381-ft2232",
+      "layers": 4,
+      "ratsnest": 144,
+      "seconds": 34.9,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 18.5,
+      "completeAtS": 18.5,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 129,
+      "trackMm": 1231.151,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "emberone",
+      "layers": 6,
+      "ratsnest": 862,
+      "seconds": 659.5,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 463.2,
+      "completeAtS": 463.2,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 1226,
+      "trackMm": 3907.186,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 22
+    },
+    {
+      "board": "argos-demo",
+      "layers": 4,
+      "ratsnest": 230,
+      "seconds": 43.7,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 17.5,
+      "completeAtS": 17.5,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 183,
+      "trackMm": 967.911,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "rp2350-pico2-bb48",
+      "layers": 4,
+      "ratsnest": 240,
+      "seconds": 1170.3,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 778.5,
+      "completeAtS": null,
+      "completionPct": 92.08,
+      "unconnected": 19,
+      "vias": 193,
+      "trackMm": 1918.45,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 19
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "cvbs-mipi-bridge",
+      "layers": 4,
+      "ratsnest": 207,
+      "seconds": 47.1,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 22.8,
+      "completeAtS": 22.8,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 723,
+      "trackMm": 1086.989,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "dual-ipex-csi-interposer",
+      "layers": 4,
+      "ratsnest": 85,
+      "seconds": 63.6,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 42.9,
+      "completeAtS": 42.9,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 696,
+      "trackMm": 901.223,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "gmsl-serializer",
+      "layers": 4,
+      "ratsnest": 252,
+      "seconds": 106.6,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 78.3,
+      "completeAtS": 78.3,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 700,
+      "trackMm": 940.406,
+      "drc": {
+        "errors": 2,
+        "errorsByType": {
+          "courtyards_overlap": 2
+        },
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "pmod-i3c-sensor",
+      "layers": 4,
+      "ratsnest": 182,
+      "seconds": 28.2,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 10.5,
+      "completeAtS": 10.5,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 104,
+      "trackMm": 505.129,
+      "drc": {
+        "errors": 7,
+        "errorsByType": {
+          "courtyards_overlap": 7
+        },
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "si-test-board",
+      "layers": 4,
+      "ratsnest": 107,
+      "seconds": 17.9,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 4.2,
+      "completeAtS": 4.2,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 108,
+      "trackMm": 428.884,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "stm32h7-hdmi-sodimm",
+      "layers": 6,
+      "ratsnest": 567,
+      "seconds": 1090.8,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 550.5,
+      "completeAtS": null,
+      "completionPct": 99.12,
+      "unconnected": 5,
+      "vias": 647,
+      "trackMm": 3369.475,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 5
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "tiliqua-motherboard",
+      "layers": 6,
+      "ratsnest": 510,
+      "seconds": 877.5,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 674.7,
+      "completeAtS": 674.7,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 612,
+      "trackMm": 3823.983,
+      "drc": {
+        "errors": 14,
+        "errorsByType": {
+          "courtyards_overlap": 14
+        },
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "buildbotics-controller",
+      "layers": 4,
+      "ratsnest": 785,
+      "seconds": 1093.5,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 886.3,
+      "completeAtS": null,
+      "completionPct": 99.75,
+      "unconnected": 2,
+      "vias": 1232,
+      "trackMm": 10735.57,
+      "drc": {
+        "errors": 4,
+        "errorsByType": {
+          "footprint_type_mismatch": 4
+        },
+        "unconnectedItems": 2
+      },
+      "viasInPinPads": 49
+    },
+    {
+      "board": "hackrf-pro",
+      "layers": 6,
+      "ratsnest": 1364,
+      "seconds": 1022.9,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 659.3,
+      "completeAtS": null,
+      "completionPct": 99.34,
+      "unconnected": 9,
+      "vias": 1022,
+      "trackMm": 7447.504,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 9
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "seven",
+      "layers": 4,
+      "ratsnest": 230,
+      "seconds": 604.9,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 420.9,
+      "completeAtS": null,
+      "completionPct": 99.57,
+      "unconnected": 1,
+      "vias": 328,
+      "trackMm": 2841.682,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 1
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "kintex-pcie",
+      "layers": 8,
+      "ratsnest": 706,
+      "seconds": 651.8,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 397.6,
+      "completeAtS": 397.6,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 1352,
+      "trackMm": 3990.177,
+      "drc": {
+        "errors": 18,
+        "errorsByType": {
+          "malformed_courtyard": 18
+        },
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "xerxes",
+      "layers": 6,
+      "ratsnest": 544,
+      "seconds": 393.4,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 307.3,
+      "completeAtS": 307.3,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 912,
+      "trackMm": 3059.267,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    }
+  ]
+}

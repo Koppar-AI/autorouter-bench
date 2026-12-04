@@ -1,0 +1,181 @@
+{
+  "tool": "koppar_filled",
+  "capS": 1200,
+  "boards": [
+    {
+      "board": "pic-programmer",
+      "layers": 2,
+      "ratsnest": 125,
+      "seconds": 22.6,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 5.8,
+      "completeAtS": 5.8,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 438,
+      "trackMm": 1427.241,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 0
+    },
+    {
+      "board": "rp2040-minimal",
+      "layers": 2,
+      "ratsnest": 150,
+      "seconds": 19.6,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 5.6,
+      "completeAtS": 5.6,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 104,
+      "trackMm": 1097.246,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 28
+    },
+    {
+      "board": "pico-vga",
+      "layers": 4,
+      "ratsnest": 180,
+      "seconds": 25,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 6.9,
+      "completeAtS": 6.9,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 199,
+      "trackMm": 1032.97,
+      "drc": {
+        "errors": 5,
+        "errorsByType": {
+          "invalid_outline": 3,
+          "copper_edge_clearance": 2
+        },
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 66
+    },
+    {
+      "board": "cm5io",
+      "layers": 4,
+      "ratsnest": 431,
+      "seconds": 629.7,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 584.7,
+      "completeAtS": 584.7,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 1340,
+      "trackMm": 11957.383,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 144
+    },
+    {
+      "board": "rk3328-som-evb",
+      "layers": 4,
+      "ratsnest": 462,
+      "seconds": 121.7,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 49.6,
+      "completeAtS": 49.6,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 969,
+      "trackMm": 4461.036,
+      "drc": {
+        "errors": 0,
+        "errorsByType": {},
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 160
+    },
+    {
+      "board": "scalenode-cm4",
+      "layers": 4,
+      "ratsnest": 446,
+      "seconds": 459.3,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 347.3,
+      "completeAtS": 347.3,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 1049,
+      "trackMm": 4838.046,
+      "drc": {
+        "errors": 24,
+        "errorsByType": {
+          "solder_mask_bridge": 2,
+          "courtyards_overlap": 4,
+          "pth_inside_courtyard": 12,
+          "shorting_items": 5,
+          "clearance": 1
+        },
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 101
+    },
+    {
+      "board": "stmp157-som-evb",
+      "layers": 4,
+      "ratsnest": 905,
+      "seconds": 391.6,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 185.7,
+      "completeAtS": 185.7,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 1769,
+      "trackMm": 13298.404,
+      "drc": {
+        "errors": 14,
+        "errorsByType": {
+          "solder_mask_bridge": 4,
+          "hole_clearance": 6,
+          "shorting_items": 4
+        },
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 346
+    },
+    {
+      "board": "imx8mp-som-evb",
+      "layers": 4,
+      "ratsnest": 997,
+      "seconds": 663,
+      "timedOut": false,
+      "version": "Koppar",
+      "finishedAtS": 236.2,
+      "completeAtS": 236.2,
+      "completionPct": 100.0,
+      "unconnected": 0,
+      "vias": 1823,
+      "trackMm": 13508.773,
+      "drc": {
+        "errors": 1,
+        "errorsByType": {
+          "clearance": 1
+        },
+        "unconnectedItems": 0
+      },
+      "viasInPinPads": 398
+    }
+  ]
+}

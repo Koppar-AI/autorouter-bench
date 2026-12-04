@@ -53,7 +53,8 @@ with `BOARD_SET=zap25`; without it every script sees the eight boards above.
 Two of them ship custom design rules (`.kicad_dru`: seven, stm32h7-hdmi-sodimm);
 they are fetched beside the board as `circuit.kicad_dru`, so every router and the
 referee judge by them. Koppar's run on this set, beside the numbers Zap! published
-for every router, is `results/2026-10-zap25/summary.md`.
+for every router, is `results/2026-12-zap25/summary.md` (the October run:
+`results/2026-10-zap25/summary.md`).
 
 | Board | Layers | Source | Licence |
 | --- | --- | --- | --- |
@@ -165,10 +166,11 @@ may know settings that do better; the harness is here so anyone can show it.
 
 ## Results
 
-`results/2026-10-placement/summary.md` is the October 2026 campaign: one workstation
+`results/2026-12-placement/summary.md` is the latest campaign: the October 2026 campaign
+(`results/2026-10-placement`) with the Koppar columns re-run on 2026-12-03; one workstation
 (24 cores, one RTX 5090), 1200 s per board, KiCad 10.0.4 as referee. How each
 column was produced, and what it does not score, is in
-`results/2026-10-placement/NOTES.md`.
+`results/2026-12-placement/NOTES.md`.
 
 Boards fully routed (100% completion) with no DRC error added, out of eight:
 
@@ -184,13 +186,14 @@ Boards fully routed (100% completion) with no DRC error added, out of eight:
 
 ### The 25 public boards
 
-`results/2026-10-zap25/summary.md`: Koppar, one run per board (measured
-2026-10-21), beside the numbers Zap! published for itself, TraceMaker, Freerouting
-and tscircuit (which we did not re-run). Each board under its own rules.
+`results/2026-12-zap25/summary.md`: Koppar, one run per board (measured
+2026-12-03; the October run is in `results/2026-10-zap25`), beside the numbers Zap!
+published for itself, TraceMaker, Freerouting and tscircuit (which we did not re-run).
+Each board under its own rules.
 
 | Router | Fully connected | Clean (0 open, 0 errors) | Connected, no more errors than the human board |
 | --- | --- | --- | --- |
-| Koppar | 14 | 11 | 14 |
+| Koppar | 17 | 12 | 17 |
 | Zap! | 14 | 6 | 9 |
 | TraceMaker | 7 | 3 | 4 |
 | Freerouting | 11 | 2 | 2 |
@@ -198,8 +201,9 @@ and tscircuit (which we did not re-run). Each board under its own rules.
 
 ### PCBWorld-Bench
 
-`results/pcbworld-2026-10/summary.md`: clean-pass rate, one attempt per board.
-Koppar 1.000 on D3-A and 1.000 on D3-B; DeepPCB reports 0.929 and 0.800, and the
+`results/pcbworld-2026-12/summary.md`: clean-pass rate, one attempt per board.
+Koppar 1.000 on D3-A and 1.000 on D3-B (re-run on 2026-12-03; the October runs are in
+`results/pcbworld-2026-10`); DeepPCB reports 0.929 and 0.800, and the
 PCBWorld paper's baselines are lower (the full table, as DeepPCB published it, is
 in the summary).
 
@@ -210,7 +214,7 @@ human reference alike: the share of high-speed track over a ground plane (and ov
 plane), ground vias beside high-speed layer changes, differential pair length mismatch and
 the share routed side by side, the narrowest track on each power net, and the routed path
 from each decoupling capacitor to its part (length and vias). `scripts/quality_campaign.py`
-runs it over a campaign: `results/2026-10-placement/quality.md`.
+runs it over a campaign: `results/2026-12-placement/quality.md`.
 
 Nets are classified by name (pairs by `_P`/`_N`-style suffixes, clocks by `CLK`, rails by
 voltage-style names); the patterns are in the script.
